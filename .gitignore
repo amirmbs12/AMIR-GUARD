@@ -6,8 +6,10 @@ __pycache__/
 venv/
 env/
 .env
+.env.*
 *.log
-RubkaSaveMessage.db
+*.db
+*.sqlite3
 offset_id.txt
 .pytest_cache/
 .mypy_cache/
