@@ -63,7 +63,7 @@ async def main() -> None:
         print("توکن وارد نشده؛ برنامه متوقف شد.")
         return
 
-    bot = Robot(token=token, max_msg_age=120)
+    bot = Robot(token=token, max_msg_age=20)
 
     # Observe updates before Rubka processes them.
     original_fetch_updates = bot._fetch_updates
