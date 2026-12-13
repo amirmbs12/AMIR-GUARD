@@ -1,1 +1,1 @@
-# Dependencies will be added after selecting the Rubika client library.
+rubka
