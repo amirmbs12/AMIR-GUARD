@@ -1,2 +1,1 @@
 rubka==8.1.7
-orjson
